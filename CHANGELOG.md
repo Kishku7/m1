@@ -4,6 +4,12 @@ All notable changes to M1 are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/); this project uses
 `<mod version>+<minecraft family>-<loader>` jar naming.
 
+## [0.20.0] - 2026-12-08 (26.4 cells)
+
+### Added
+- **Minecraft 26.4 (release) support on Fabric and NeoForge.** The jars accept the whole 26.4 line.
+  NeoForge is built against 26.4.0.0-beta.
+
 ## [0.19.2] - 2026-11-24 (26.4 cell only)
 
 - Rebuilt the Fabric 26.4 jar for Minecraft 26.4 pre-release 1 (it was pinned to 26.4-snapshot-10). No source change; the jar

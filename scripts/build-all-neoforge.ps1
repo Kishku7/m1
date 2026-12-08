@@ -10,6 +10,7 @@ $matrix=[ordered]@{
   "26.1"=@{mc="26.1.2"; neo="26.1.2.109"; mcRange="[26.1,26.2)"; neoRange="[26.1.0-alpha,)"; pf="84"}
   "26.2"=@{mc="26.2";   neo="26.2.0.88";  mcRange="[26.2,26.3)"; neoRange="[26.2.0-alpha,)"; pf="88"}
   "26.3"=@{mc="26.3";   neo="26.3.0.4-beta";   mcRange="[26.3,26.4)"; neoRange="[26.3.0-alpha,)"; pf="97"}
+  "26.4"=@{mc="26.4";   neo="26.4.0.0-beta";   mcRange="[26.4,26.5)"; neoRange="[26.4.0-alpha,)"; pf="104"}
 }
 if(-not $Versions -or $Versions.Count -eq 0){$Versions=@($matrix.Keys)}
 $modver=(Select-String -Path (Join-Path $nf "gradle.properties") -Pattern '^mod_version=(.+)$').Matches[0].Groups[1].Value
