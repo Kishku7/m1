@@ -4,6 +4,12 @@ All notable changes to M1 are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/); this project uses
 `<mod version>+<minecraft family>-<loader>` jar naming.
 
+## [0.20.1] - 2026-12-11
+
+For the Minecraft 26.4 NeoForge build only. Every other build is unchanged.
+
+- Changed: rebuilt and tested against NeoForge 26.4.0.19-beta (was 26.4.0.0-beta). There is no change in behaviour, and the jar still loads on every NeoForge 26.4 build.
+
 ## [0.20.0] - 2026-12-08 (26.4 cells)
 
 ### Added
